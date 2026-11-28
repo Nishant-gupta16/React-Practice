@@ -1,7 +1,19 @@
-function Card(){
+function StudentCard(props) {
+  return (
+    <div className="student-card">
+      <img
+        src={props.img}
+        alt="Student"
+        className="student-img"
+      />
 
+      <h2>{props.user}</h2>
 
-    return 'Hello my mane is Nishant Gupta.'
+      <button className="history-btn">
+        View History
+      </button>
+    </div>
+  );
 }
 
-export default Card;
+export default StudentCard;
